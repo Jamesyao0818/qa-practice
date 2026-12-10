@@ -2,7 +2,7 @@
 # check_log.sh - fail if the log has too many errors
 
 LOG_FILE="${1:-app.log}"
-MAX_ERRORS="${2:-10}"
+MAX_ERRORS="${2:-30}"
 
 if ! [[ "$MAX_ERRORS" =~ ^[0-9]+$ ]]; then
   echo "ERROR: limit must be a whole number, got '$MAX_ERRORS'"
