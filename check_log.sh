@@ -14,7 +14,7 @@ if [ ! -f "$LOG_FILE" ]; then
   exit 2
 fi
 
-error_count=$(grep -c ERROR "$LOG_FILE")
+error_count=$(awk '$3 == "ERROR" {n++} END {print n+0}' "$LOG_FILE")
 echo "Errors found: $error_count (limit: $MAX_ERRORS)"
 
 if [ "$error_count" -gt "$MAX_ERRORS" ]; then
