@@ -1,5 +1,5 @@
 # QA Practice
-![Tests](https://github.com/Jamesyao0818/qa-practice/actions/workflows/tests.yml/badge.svg)
+
 Small practice project for software QA skills: log checking, exit codes, and automated tests.
 
 ## What's inside
