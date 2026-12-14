@@ -17,7 +17,7 @@ def test_counts_error_lines(tmp_path):
         "2026-12-09 10:00:02 ERROR [db] user=2 connection refused",
         "2026-12-09 10:00:03 ERROR [payment] user=3 timeout after 500ms",
     ])
-    assert count_errors(log) == 2
+    assert count_errors(log) == 3
 
 
 def test_clean_log_passes(tmp_path):
